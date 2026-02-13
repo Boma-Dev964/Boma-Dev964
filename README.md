@@ -1,16 +1,45 @@
-## Hi there 👋
+<h1 align="center">👋 Salut, moi c'est Boma</h1>
 
-<!--
-**Boma-Dev964/Boma-Dev964** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+💻 Développeur Full Stack Junior <br>
+🎓 Étudiant en Informatique <br>
+📍 Madagascar
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 À propos de moi
+Passionné par le développement d'applications de gestion et les projets web.
+Je travaille principalement avec Java, PHP et MySQL.
+
+---
+
+## 🛠️ Technologies & Outils
+
+- 💻 Java (Swing, JEE)
+- 🌐 PHP
+- 🗄️ MySQL
+- 🎨 HTML / CSS
+- 🐍 Python
+- 🔧 Git & GitHub
+
+---
+
+## 📂 Projets importants
+
+- 🧾 Application de facturation JIRAMA
+- 🎓 Système de gestion de notes des étudiants
+- 📅 Application de planification de réunion
+- 🌐 Applications Web en PHP
+
+---
+
+## 📊 Statistiques GitHub
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Boma-Dev964&show_icons=true&theme=dark)
+
+---
+
+## 📫 Contact
+
+📧 tonemail@gmail.com
