@@ -1,8 +1,3 @@
-Parfait 👌 je te fais une version **professionnelle + percutante + avec liens projets résumés**.
-(Tu devras juste remplacer les `#` par les vrais liens GitHub de tes repositories.)
-
----
-
 # 👩‍💻 IANTSONIRINA Tarabolana Marie Joseagnesita
 
 🎓 Master en Informatique – ISSIG
@@ -128,11 +123,5 @@ Anglais (Intermédiaire)
 
 ---
 
-Si tu veux, je peux maintenant te faire :
-
-🔥 Version ultra moderne avec badges dynamiques GitHub
-🌈 Version colorée adaptée à ton portfolio
-💎 Version internationale 100% en anglais
-🚀 Version orientée recruteur tech senior
 
 Laquelle tu veux ?
